@@ -10,6 +10,9 @@ My research interests include LLM Reasoning, Building and Evaluating LLM Agents 
 
 
 ## News
+- **[July. 2026]** Check our new [paper](https://aclanthology.org/2026.bea-1.47.pdf) about Dialogue Dataset for Student Collaboration.
+- **[May. 2026]** I was awarded as a Silver Reviewer for ICML 2026.
+- **[Mar. 2026]** One paper is accepted to CHI 2026.
 - **[Sep. 2025]** Check our new [preprint](https://arxiv.org/abs/2510.07768) about scalable tool making for tool-augmented reasoning.
 - **[May. 2025]** One paper is accepted to ACL 2025 findings.
 - **[Apr. 2025]** Check out our new preprint about the [LLM persona simulation](https://arxiv.org/pdf/2504.06460).
