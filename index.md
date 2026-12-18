@@ -10,8 +10,8 @@ My research interests include LLM Reasoning, Building and Evaluating LLM Agents 
 
 
 ## News
-- **[Dec. 2026]** Two of our papers on LLM routing for agentic tasks were accepted to ICLR.
-- **[Dec. 2026]** Our paper on AI for education was accepted to CHI.
+- **[Dec. 2026]** Two of our papers on LLM routing for agentic tasks were accepted to ICLR 2027.
+- **[Dec. 2026]** Our paper on AI for education was accepted to CHI 2027.
 - **[July. 2026]** Check our new [paper](https://aclanthology.org/2026.bea-1.47.pdf) about Dialogue Dataset for Student Collaboration.
 - **[May. 2026]** I was awarded as a Silver Reviewer for ICML 2026.
 - **[Mar. 2026]** One paper is accepted to CHI 2026.
